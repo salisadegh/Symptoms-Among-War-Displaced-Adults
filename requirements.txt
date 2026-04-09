@@ -1,0 +1,10 @@
+pandas>=1.5
+numpy>=1.23
+pyreadstat>=1.2
+scikit-learn>=1.2
+xgboost>=1.7
+shap>=0.42
+matplotlib>=3.6
+scipy>=1.10
+pyarrow>=10.0
+openpyxl>=3.0
